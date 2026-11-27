@@ -1,0 +1,96 @@
+﻿# Virtual environments
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyd
+
+# Testing
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Credentials
+credentials/
+token.json
+client_secret*.json
+*.pem
+*.key
+
+# Databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Logs
+*.log
+logs/
+
+# Generated data
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+
+data/*.db
+data/*.sqlite
+data/*.sqlite3
+data/*token*.json
+
+# Generated reports
+reports/*
+!reports/.gitkeep
+
+# IDE and operating system
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Google OAuth credentials
+credentials.json
+credentials*.json
+token.json
+token*.json
+*token*.json
+
+# Local databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Generated reports and logs
+logs/
+reports/
+gemini_error.txt
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Local application data
+data/*.db
+data/*token*.json
+
+# Keep public reference datasets
+!data/reference/
+!data/reference/*.csv
